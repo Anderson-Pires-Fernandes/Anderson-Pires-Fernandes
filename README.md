@@ -1,15 +1,17 @@
 # Olá, eu sou o Anderson Pires Fernandes! 👋
 
-Transformando ideias em códigos eficientes e experiências interativas. Sou um desenvolvedor focado no ecossistema JavaScript, criando soluções web robustas e dinâmicas.
+Desenvolvedor focado no ecossistema JavaScript, criando interfaces dinâmicas e expandindo conhecimentos para o desenvolvimento de soluções completas de ponta a ponta.
 
 ---
 
 ### 🚀 Sobre Mim
 
-- 💻 **Stack Principal:** Desenvolvimento Web focado em JavaScript.
+- 🎓 **Formação:** Estudante de **Análise e Desenvolvimento de Sistemas (ADS)**.
+- 📚 **Especialização:** Cursando Desenvolvimento Web Full Stack.
 - ⚛️ **Frontend:** Criação de interfaces modernas, fluidas e componentizadas utilizando **React**.
-- ⚙️ **Back-end em Evolução:** Atualmente expandindo meus horizontes e aprofundando estudos em **Node.js** com JavaScript para construir aplicações completas de ponta a ponta.
-- 🎯 **Objetivo:** Continuar evoluindo na engenharia de software, combinando interfaces dinâmicas com servidores eficientes e estruturados.
+- ⚙️ **Back-end em Evolução:** Atualmente aprofundando estudos em **Node.js** com JavaScript para integrar o ecossistema do servidor.
+- 📫 **Contato:** [pires.fernandescg@yahoo.com.br](mailto:pires.fernandescg@yahoo.com.br)
+- 🎯 **Objetivo:** Ingressar no mercado de tecnologia para aplicar meus conhecimentos práticos, ganhar experiência real e evoluir continuamente como desenvolvedor.
 
 ---
 
@@ -43,6 +45,7 @@ Aqui estão as principais ferramentas, linguagens e tecnologias que utilizo e ve
 
 ### 🌐 Vamos nos conectar?
 
-Estou sempre aberto a trocar ideias sobre tecnologia, arquitetura de software e novas oportunidades de aprendizado ou colaboração.
+Estou sempre aberto a trocar ideias sobre tecnologia, projetos e novas oportunidades de aprendizado ou colaboração.
 
 [![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anderson-pires-fernandes-b86142208/)
+[![Yahoo Mail](https://img.shields.io/badge/Yahoo!_Mail-6001d2?style=for-the-badge&logo=yahoo&logoColor=white)](mailto:pires.fernandescg@yahoo.com.br)
